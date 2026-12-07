@@ -27,6 +27,6 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
-    - uses: andrewaylett/pre-commit-action@1cddacb0aba1ab357021b8348e6e8bf58a9b96a9 # v4.7.0-18
+    - uses: andrewaylett/pre-commit-action@ff68e241ac52fd9040e75e9de487e10946e2b2c6 # v4.7.0-19
       env:
         SKIP: dedupe,prettier
