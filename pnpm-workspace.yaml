@@ -15,7 +15,7 @@ overrides:
 catalog:
   "@eslint/js": 9.39.5
   "@jest/globals": 30.5.2
-  "@next/eslint-plugin-next": 16.4.5
+  "@next/eslint-plugin-next": 16.5.1
   "@prettier/plugin-xml": 3.4.2
   "@swc/jest": 0.2.39
   "@tailwindcss/postcss": 4.3.5
