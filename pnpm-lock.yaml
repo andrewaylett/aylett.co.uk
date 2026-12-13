@@ -171,8 +171,8 @@ catalogs:
       specifier: 30.5.2
       version: 30.5.2
     '@next/eslint-plugin-next':
-      specifier: 16.4.5
-      version: 16.4.5
+      specifier: 16.5.1
+      version: 16.5.1
     '@prettier/plugin-xml':
       specifier: 3.4.2
       version: 3.4.2
@@ -526,7 +526,7 @@ importers:
         version: 30.5.2(supports-color@8.1.1)
       '@next/eslint-plugin-next':
         specifier: 'catalog:'
-        version: 16.4.5(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
+        version: 16.5.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
       '@prettier/plugin-xml':
         specifier: 'catalog:'
         version: 3.4.2(prettier@3.9.10)
@@ -1296,6 +1296,9 @@ packages:
 
   '@next/eslint-plugin-next@16.4.5':
     resolution: {integrity: sha512-dNmc4y4En/34tWxaBFF2tG/R9GeiRwVPf7v8Az/Pqk8FcT4Uv0ePmrZKvWBL2nFy1QprPgJW+6XjfyV6jbRV3Q==}
+
+  '@next/eslint-plugin-next@16.5.1':
+    resolution: {integrity: sha512-3OZEjHBzhqx7EdtYsF0H+u4uDoebQoCsZvnMudKtLV03CYk8dCf2RO+JrvneQHjjlSckQT8QAY7dDE9JRraqrg==}
 
   '@next/swc-darwin-arm64@16.4.5':
     resolution: {integrity: sha512-W5TniBzWKASbNNwHZ/S/f1MxQUXU/LdjklVMWA0Ujbfl7SZnUzFls45hO0i/sF7Bx1jJBWp7WWmoQajXtX/O8A==}
@@ -5773,6 +5776,13 @@ snapshots:
   '@next/env@16.4.5': {}
 
   '@next/eslint-plugin-next@16.4.5(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))':
+    dependencies:
+      '@eslint-community/eslint-utils': 4.9.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
+      fast-glob: 3.3.1
+    transitivePeerDependencies:
+      - eslint
+
+  '@next/eslint-plugin-next@16.5.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
       fast-glob: 3.3.1
