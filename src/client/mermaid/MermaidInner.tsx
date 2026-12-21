@@ -21,8 +21,8 @@ const DEFAULT_CONFIG: MermaidConfig = {
   logLevel: 'error',
   securityLevel: 'loose',
   arrowMarkerAbsolute: false,
+  htmlLabels: true,
   flowchart: {
-    htmlLabels: true,
     curve: 'linear',
   },
   sequence: {
