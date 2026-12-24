@@ -52,6 +52,8 @@ describe('QRCodeForm', () => {
   beforeEach(() => {
     Object.defineProperty(globalThis, 'navigator', {
       value: {
+        // Next reads this to decide whether a bot is asking
+        userAgent: 'jest',
         clipboard: {
           write: jest.fn(),
         },
