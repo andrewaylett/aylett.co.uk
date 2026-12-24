@@ -247,8 +247,8 @@ catalogs:
       specifier: 1.0.0
       version: 1.0.0
     baseline-browser-mapping:
-      specifier: 2.11.44
-      version: 2.11.44
+      specifier: 2.11.46
+      version: 2.11.46
     browserslist:
       specifier: 4.29.6
       version: 4.29.6
@@ -602,7 +602,7 @@ importers:
         version: 1.0.0
       baseline-browser-mapping:
         specifier: 'catalog:'
-        version: 2.11.44
+        version: 2.11.46
       browserslist:
         specifier: 'catalog:'
         version: 4.29.6
@@ -2478,8 +2478,8 @@ packages:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
 
-  baseline-browser-mapping@2.11.44:
-    resolution: {integrity: sha512-PLpJYAY52EQ4M5wQLvf3P4xUN5YkMKgvSj4blxNwUphH7AqgHzXSscLg1xGVHJp0Q7bWAONvTQ8NjUo3R5ERIw==}
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -6968,7 +6968,7 @@ snapshots:
 
   balanced-match@4.0.4: {}
 
-  baseline-browser-mapping@2.11.44: {}
+  baseline-browser-mapping@2.11.46: {}
 
   bidi-js@1.1.0:
     dependencies:
@@ -6989,7 +6989,7 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.44
+      baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001834
       electron-to-chromium: 1.5.501
       node-releases: 2.0.67
@@ -9351,7 +9351,7 @@ snapshots:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
       '@swc/helpers': 0.5.24
-      baseline-browser-mapping: 2.11.44
+      baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001834
       postcss: 8.5.23
       react: 19.3.1
