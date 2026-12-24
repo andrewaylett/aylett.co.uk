@@ -190,8 +190,8 @@ catalogs:
       specifier: 30.5.2
       version: 30.5.2
     '@next/eslint-plugin-next':
-      specifier: 16.5.2
-      version: 16.5.2
+      specifier: 16.5.3
+      version: 16.5.3
     '@prettier/plugin-xml':
       specifier: 3.4.2
       version: 3.4.2
@@ -545,7 +545,7 @@ importers:
         version: 30.5.2(supports-color@8.1.1)
       '@next/eslint-plugin-next':
         specifier: 'catalog:'
-        version: 16.5.2(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
+        version: 16.5.3(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
       '@prettier/plugin-xml':
         specifier: 'catalog:'
         version: 3.4.2(prettier@3.10.3)
@@ -1315,6 +1315,9 @@ packages:
 
   '@next/eslint-plugin-next@16.5.2':
     resolution: {integrity: sha512-YrZUYplFT3QX2YA8nxIPQcsCGnnv15e2oYXn/Mh3hJyf8Ausd/PlZem3DgmAIO/+POBfYhJGCzSmoLjtUDxFYg==}
+
+  '@next/eslint-plugin-next@16.5.3':
+    resolution: {integrity: sha512-n4h3UnNTOGCuab2o9msLmXKU/mWU8dkUeNzsVdq0tgRBgY3vvhR1W01vE3TfUkqvZdDnLQPd9WW4WjVgGRiqpw==}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     resolution: {integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==}
@@ -5911,6 +5914,13 @@ snapshots:
     transitivePeerDependencies:
       - eslint
 
+  '@next/eslint-plugin-next@16.5.3(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))':
+    dependencies:
+      '@eslint-community/eslint-utils': 4.9.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
+      fast-glob: 3.3.1
+    transitivePeerDependencies:
+      - eslint
+
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     optional: true
 
@@ -7762,7 +7772,7 @@ snapshots:
       pluralize: 8.0.0
       regexp-tree: 0.1.27
       regjsparser: 0.13.4
-      semver: 7.8.5
+      semver: 7.8.6
       strip-indent: 4.1.1
 
   eslint-scope@8.4.0:
@@ -9827,8 +9837,7 @@ snapshots:
 
   semver@7.8.5: {}
 
-  semver@7.8.6:
-    optional: true
+  semver@7.8.6: {}
 
   server-only@0.0.1: {}
 
