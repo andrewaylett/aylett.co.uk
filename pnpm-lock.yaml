@@ -298,8 +298,8 @@ catalogs:
       specifier: 3.0.0
       version: 3.0.0
     immer:
-      specifier: 11.2.16
-      version: 11.2.16
+      specifier: 11.2.25
+      version: 11.2.25
     jest:
       specifier: 30.5.2
       version: 30.5.2
@@ -442,7 +442,7 @@ importers:
         version: 1.11.13
       immer:
         specifier: 'catalog:'
-        version: 11.2.16
+        version: 11.2.25
       mdast-util-from-markdown:
         specifier: 'catalog:'
         version: 2.1.0(supports-color@8.1.1)
@@ -3506,8 +3506,8 @@ packages:
     resolution: {integrity: sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ==}
     engines: {node: '>= 4'}
 
-  immer@11.2.16:
-    resolution: {integrity: sha512-6bHcAbK1Wi2iAzaFWu7BYJc0h8GZPRjl30oMsdsWMJEdgi/2T3FdNz+q2I+yXRvz6JXG9a1eTCMkdLUYXimp+w==}
+  immer@11.2.25:
+    resolution: {integrity: sha512-pHhl/pPQJRbvSBHffrtTlHWx2v/psa9XrfslfU4zKrkPmo5O9ingSxkOUDo3w6qMcGlpL04wXmLB2TFsUBHxtA==}
 
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
@@ -6067,7 +6067,7 @@ snapshots:
     dependencies:
       '@standard-schema/spec': 1.1.0
       '@standard-schema/utils': 0.3.0
-      immer: 11.2.16
+      immer: 11.2.25
       redux: 5.0.1
       redux-thunk: 3.1.0(redux@5.0.1)
       reselect: 5.2.0
@@ -8173,7 +8173,7 @@ snapshots:
 
   ignore@7.0.14: {}
 
-  immer@11.2.16: {}
+  immer@11.2.25: {}
 
   import-fresh@3.3.1:
     dependencies:
@@ -9635,7 +9635,7 @@ snapshots:
       decimal.js-light: 2.5.1
       es-toolkit: 1.53.1
       eventemitter3: 5.0.4
-      immer: 11.2.16
+      immer: 11.2.25
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-is: 19.3.1
