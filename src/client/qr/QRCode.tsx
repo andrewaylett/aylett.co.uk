@@ -54,7 +54,7 @@ function useOptimisedQr(state: QRCodeContent, href: URL) {
 
   const finalText = (state.renderAsQuine && href.href) || state.text;
 
-  const optimisedValue: string = useQrValue(finalText, state.shouldOptimiseUrl);
+  const optimisedValue = useQrValue(finalText, state.shouldOptimiseUrl);
 
   const nonOptimisedQr = useQRCode({
     value: finalText,

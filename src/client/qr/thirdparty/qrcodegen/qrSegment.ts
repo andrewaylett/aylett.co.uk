@@ -200,7 +200,7 @@ export class QrSegment {
     for (let i = m - 1; i > 0;) {
       const j: int = fromIdx[i];
       const mode: Mode = fromMode[i];
-      const substr: string = text.slice(bounds[j], bounds[i]);
+      const substr = text.slice(bounds[j], bounds[i]);
       if (mode === Mode.NUMERIC) {
         result.unshift(QrSegment.makeNumeric(substr).withText(substr));
       } else if (mode === Mode.ALPHANUMERIC) {

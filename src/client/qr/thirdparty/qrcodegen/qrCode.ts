@@ -35,7 +35,7 @@ export class QrCode {
   // QR Code version is automatically chosen for the output. The ECC level of the result may be higher than the
   // ecl argument if it can be done without increasing the version.
   public static encodeText(text: string, ecl: Ecc): QrCode {
-    const segs: QrSegment[] = QrSegment.makeSegments(text);
+    const segs = QrSegment.makeSegments(text);
     return QrCode.encodeSegments(segs, ecl);
   }
 
@@ -44,7 +44,7 @@ export class QrCode {
   // bytes allowed is 2953. The smallest possible QR Code version is automatically chosen for the output.
   // The ECC level of the result may be higher than the ecl argument if it can be done without increasing the version.
   public static encodeBinary(data: readonly byte[], ecl: Ecc): QrCode {
-    const seg: QrSegment = QrSegment.makeBytes(data);
+    const seg = QrSegment.makeBytes(data);
     return QrCode.encodeSegments([seg], ecl);
   }
 
@@ -85,7 +85,7 @@ export class QrCode {
     for (version = minVersion; ; version++) {
       const dataCapacityBits: int =
         QrCode.getNumDataCodewords(version, ecl) * 8; // Number of data bits available
-      const usedBits: number = QrSegment.getTotalBits(segs, version);
+      const usedBits = QrSegment.getTotalBits(segs, version);
       if (usedBits <= dataCapacityBits) {
         dataUsedBits = usedBits;
         break; // This version number is found to be suitable
@@ -332,7 +332,7 @@ export class QrCode {
 
     // Draw two copies
     for (let i = 0; i < 18; i++) {
-      const color: boolean = getBit(bits, i);
+      const color = getBit(bits, i);
       const a: int = this.size - 11 + (i % 3);
       const b: int = Math.floor(i / 3);
       this.setFunctionModule(a, b, color);

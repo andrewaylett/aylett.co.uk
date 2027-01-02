@@ -101,7 +101,7 @@ export function LineTraceWordGame(): React.JSX.Element {
   const [foundInternalState, setFound] = useState<string[] | undefined>();
   const [puzzleInternalState, setPuzzleState] = useState<Puzzle | undefined>();
 
-  const found: string[] =
+  const found =
     foundInternalState ??
     (typeof savedFoundState === 'symbol' ? EMPTY_ARRAY : savedFoundState);
   const puzzleState: Puzzle | undefined =
